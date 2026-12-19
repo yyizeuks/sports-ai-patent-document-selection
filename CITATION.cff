@@ -15,6 +15,8 @@ authors:
     email: yyizeuks@cau.ac.kr
     orcid: "https://orcid.org/0000-0001-8112-407X"
 version: 1.0.0
+doi: 10.5281/zenodo.25418098
+date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/yyizeuks/sports-ai-patent-document-selection"
 abstract: "Record index, analysis scripts, and result files supporting the manuscript 'Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents'. The index lists the 11,669 WIPO PATENTSCOPE patent publication records retained after intake preprocessing, with membership flags for the 11,407-document base corpus and the S2 (1,602) and S3 (874) lexical subsets."

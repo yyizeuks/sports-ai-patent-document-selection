@@ -1,5 +1,7 @@
 # Data and code for: Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418098.svg)](https://doi.org/10.5281/zenodo.25418098)
+
 **Authors:** Youngbin Kim<sup>1</sup>, Doug Hyun Han<sup>2</sup>, and Jea Woog Lee<sup>3</sup>
 (corresponding author: yyizeuks@cau.ac.kr, ORCID [0000-0001-8112-407X](https://orcid.org/0000-0001-8112-407X))
 
@@ -65,7 +67,11 @@ The code in `code/` and the result files in `results/` are released under the MI
 
 ## Citation
 
-Please cite the manuscript and this archive. The archive's DOI is shown on its Zenodo record, and GitHub's "Cite this repository" button uses `CITATION.cff`.
+Please cite the manuscript and this archive:
+
+Kim, Y., Han, D. H., & Lee, J. W. (2026). *Data and code for: Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25418098
+
+DOI of version 1.0.0: [10.5281/zenodo.25418098](https://doi.org/10.5281/zenodo.25418098); DOI of all versions: [10.5281/zenodo.25418097](https://doi.org/10.5281/zenodo.25418097). GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## Funding
 
