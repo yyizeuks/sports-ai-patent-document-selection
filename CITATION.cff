@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+type: dataset
+title: "Data and code for: Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents"
+authors:
+  - family-names: Kim
+    given-names: Youngbin
+    affiliation: "Graduate School of Advanced Imaging Science, Multimedia and Film, Chung-Ang University"
+  - family-names: Han
+    given-names: Doug Hyun
+    affiliation: "Department of Psychiatry, Chung-Ang University Hospital"
+  - family-names: Lee
+    given-names: Jea Woog
+    affiliation: "College of Sport Sciences, Chung-Ang University"
+    email: yyizeuks@cau.ac.kr
+    orcid: "https://orcid.org/0000-0001-8112-407X"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/yyizeuks/sports-ai-patent-document-selection"
+abstract: "Record index, analysis scripts, and result files supporting the manuscript 'Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents'. The index lists the 11,669 WIPO PATENTSCOPE patent publication records retained after intake preprocessing, with membership flags for the 11,407-document base corpus and the S2 (1,602) and S3 (874) lexical subsets."
+keywords:
+  - patent analysis
+  - topic modeling
+  - nonnegative matrix factorization
+  - reproducibility
+  - sports technology
+  - artificial intelligence
+  - text mining

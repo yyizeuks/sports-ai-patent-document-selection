@@ -1,0 +1,34 @@
+{
+  "title": "Data and code for: Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents",
+  "upload_type": "dataset",
+  "description": "<p>Record index, analysis scripts, and result files supporting the manuscript <em>Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents</em> (Youngbin Kim, Doug Hyun Han, and Jea Woog Lee).</p><p>The record index lists the 11,669 patent publication records (WIPO PATENTSCOPE Database) retained after intake preprocessing, with membership flags for the 11,407-document base corpus and the S2 (1,602) and S3 (874) lexical subsets. The scripts cover the base-corpus NMF analysis, the topic-count sweep, the five-configuration comparison on the base corpus, the subset refits, and the shortlist and growth computations; the result files hold their saved outputs. Patent titles and abstracts are not redistributed; they are available from the WIPO PATENTSCOPE Database by publication number.</p>",
+  "creators": [
+    {
+      "name": "Kim, Youngbin",
+      "affiliation": "Graduate School of Advanced Imaging Science, Multimedia and Film, Chung-Ang University"
+    },
+    {
+      "name": "Han, Doug Hyun",
+      "affiliation": "Department of Psychiatry, Chung-Ang University Hospital"
+    },
+    {
+      "name": "Lee, Jea Woog",
+      "affiliation": "College of Sport Sciences, Chung-Ang University",
+      "orcid": "0000-0001-8112-407X"
+    }
+  ],
+  "keywords": [
+    "patent analysis",
+    "topic modeling",
+    "nonnegative matrix factorization",
+    "reproducibility",
+    "sports technology",
+    "artificial intelligence",
+    "text mining"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "notes": "Funding: Ministry of Education of the Republic of Korea and National Research Foundation of Korea (NRF-2024S1A5A2A03040421). Source data: WIPO PATENTSCOPE Database; WIPO bears no responsibility for the integrity or accuracy of the data contained herein."
+}
