@@ -1,0 +1,44 @@
+{
+ "S2": {
+  "docs": 1602,
+  "vocab": 2439,
+  "vocab_match": true,
+  "restrict_refit_ari_same_seed": {
+   "0": 0.1935,
+   "1": 0.151,
+   "2": 0.1512,
+   "3": 0.1918,
+   "4": 0.1499
+  },
+  "same_seed_min": 0.1499,
+  "same_seed_max": 0.1935,
+  "same_seed_mean": 0.1675,
+  "all_pairs_min": 0.1494,
+  "all_pairs_max": 0.1939,
+  "subset_refit_seed_pair_ari_mean": 0.715,
+  "subset_refit_seed_pair_ari_mean_full": 0.7149663953240526,
+  "subset_refit_seed_pair_ari_min": 0.526,
+  "subset_refit_seed_pair_ari_max": 0.9972
+ },
+ "S3": {
+  "docs": 874,
+  "vocab": 1577,
+  "vocab_match": true,
+  "restrict_refit_ari_same_seed": {
+   "0": 0.1352,
+   "1": 0.1366,
+   "2": 0.1366,
+   "3": 0.1357,
+   "4": 0.1341
+  },
+  "same_seed_min": 0.1341,
+  "same_seed_max": 0.1366,
+  "same_seed_mean": 0.1356,
+  "all_pairs_min": 0.1328,
+  "all_pairs_max": 0.1366,
+  "subset_refit_seed_pair_ari_mean": 0.9972,
+  "subset_refit_seed_pair_ari_mean_full": 0.9971777008536608,
+  "subset_refit_seed_pair_ari_min": 0.9943,
+  "subset_refit_seed_pair_ari_max": 1.0
+ }
+}

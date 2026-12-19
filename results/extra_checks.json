@@ -1,0 +1,22 @@
+{
+ "W_vs_q_disagreement_per_seed": [
+  2333,
+  2334,
+  2337,
+  2336,
+  2333
+ ],
+ "ARI_W_vs_q_seed0": 0.591,
+ "base_seed0_topic_distribution_over_S2": [
+  63,
+  365,
+  176,
+  259,
+  163,
+  11,
+  86,
+  479
+ ],
+ "S2_K12_NMF_seed_ARI_W": 0.9842,
+ "S2_K12_NMF_seed_ARI_q": 0.9996
+}

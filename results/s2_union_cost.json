@@ -1,0 +1,14 @@
+{
+ "hard_top3_{2,3,6}": 902,
+ "hard_union_{0,2,3,6}": 1016,
+ "mass_top3_{0,2,3}": 1024,
+ "mass_union_{0,2,3,6}": 1172,
+ "hard_set_under_mass_assign": 999,
+ "mass_set_under_hard_assign": 808,
+ "N": 1602,
+ "disagree": 263,
+ "sym_diff": 402,
+ "in_both": 762,
+ "only_hard": 140,
+ "only_mass": 262
+}

@@ -1,0 +1,687 @@
+{
+ "settings": "K = 8, seeds 0-4, base corpus 11,407 docs; Cv window 110, NPMI window 10, top-10 words; ARI = mean of 10 seed pairs",
+ "LDA": {
+  "cv_mean": 0.6054,
+  "cv_sd": 0.0154,
+  "npmi_mean": 0.0677,
+  "npmi_sd": 0.0069,
+  "ari_mean": 0.3209,
+  "ari_sd": 0.0527,
+  "cv_per_seed": [
+   0.6105,
+   0.5783,
+   0.6087,
+   0.6164,
+   0.6132
+  ],
+  "npmi_per_seed": [
+   0.0681,
+   0.0557,
+   0.0732,
+   0.0708,
+   0.0706
+  ],
+  "sec_mean": 27.7,
+  "checks": {
+   "row_order": true,
+   "requested_topics": true,
+   "in_vocab": true,
+   "finite": true
+  },
+  "topics_seed0": [
+   [
+    "exercise",
+    "artificial_intelligence",
+    "machine_learning",
+    "training",
+    "least",
+    "model",
+    "patient",
+    "health",
+    "service",
+    "analysis"
+   ],
+   [
+    "battery",
+    "material",
+    "water",
+    "product",
+    "temperature",
+    "cycle",
+    "carbon",
+    "air",
+    "gas",
+    "surface"
+   ],
+   [
+    "management",
+    "cycle",
+    "operation",
+    "analysis",
+    "monitoring",
+    "intelligent",
+    "equipment",
+    "control",
+    "fault",
+    "real"
+   ],
+   [
+    "image",
+    "shooting",
+    "camera",
+    "vehicle",
+    "control",
+    "video",
+    "monitoring",
+    "target",
+    "equipment",
+    "intelligent"
+   ],
+   [
+    "body",
+    "robot",
+    "sensor",
+    "control",
+    "pressure",
+    "platform",
+    "steel",
+    "tunnel",
+    "climbing",
+    "door"
+   ],
+   [
+    "image",
+    "model",
+    "detection",
+    "target",
+    "feature",
+    "deep_learning",
+    "skeleton",
+    "recognition",
+    "network",
+    "training"
+   ],
+   [
+    "arranged",
+    "camera",
+    "assembly",
+    "side",
+    "mechanism",
+    "plate",
+    "body",
+    "end",
+    "connected",
+    "utility_model"
+   ],
+   [
+    "model",
+    "prediction",
+    "cycle",
+    "parameter",
+    "machine_learning",
+    "training",
+    "optimization",
+    "algorithm",
+    "test",
+    "network"
+   ]
+  ],
+  "sec_per_seed": [
+   27.63,
+   27.55,
+   28.7,
+   26.48,
+   28.32
+  ]
+ },
+ "NMF": {
+  "cv_mean": 0.6124,
+  "cv_sd": 0.0,
+  "npmi_mean": 0.073,
+  "npmi_sd": 0.0,
+  "ari_mean": 0.9986,
+  "ari_sd": 0.0007,
+  "cv_per_seed": [
+   0.6124,
+   0.6124,
+   0.6124,
+   0.6124,
+   0.6124
+  ],
+  "npmi_per_seed": [
+   0.073,
+   0.073,
+   0.073,
+   0.073,
+   0.073
+  ],
+  "sec_mean": 0.4,
+  "checks": {
+   "row_order": true,
+   "requested_topics": true,
+   "in_vocab": true,
+   "finite": true
+  },
+  "topics_seed0": [
+   [
+    "image",
+    "processing",
+    "shooting",
+    "deep_learning",
+    "detection",
+    "recognition",
+    "identification",
+    "feature",
+    "camera",
+    "face"
+   ],
+   [
+    "model",
+    "training",
+    "prediction",
+    "machine_learning",
+    "cycle",
+    "parameter",
+    "network",
+    "management",
+    "battery",
+    "feature"
+   ],
+   [
+    "camera",
+    "arranged",
+    "body",
+    "assembly",
+    "monitoring",
+    "control",
+    "shooting",
+    "mechanism",
+    "plate",
+    "robot"
+   ],
+   [
+    "exercise",
+    "patient",
+    "motion",
+    "training",
+    "artificial_intelligence",
+    "body",
+    "recommendation",
+    "terminal",
+    "health",
+    "movement"
+   ],
+   [
+    "skeleton",
+    "human_body",
+    "action",
+    "motion",
+    "recognition",
+    "posture",
+    "feature",
+    "behavior",
+    "human",
+    "three_dimensional"
+   ],
+   [
+    "vehicle",
+    "unmanned_aerial",
+    "inspection",
+    "detection",
+    "traffic",
+    "flight",
+    "picture",
+    "shooting",
+    "control",
+    "identification"
+   ],
+   [
+    "target",
+    "object",
+    "detection",
+    "shooting",
+    "electronic_equipment",
+    "tracking",
+    "determining",
+    "picture",
+    "medium",
+    "position"
+   ],
+   [
+    "video",
+    "frame",
+    "sport",
+    "player",
+    "monitoring",
+    "analysis",
+    "game",
+    "processing",
+    "content",
+    "action"
+   ]
+  ],
+  "sec_per_seed": [
+   0.33,
+   0.49,
+   0.35,
+   0.38,
+   0.41
+  ]
+ },
+ "KMeans-TFIDF": {
+  "cv_mean": 0.6428,
+  "cv_sd": 0.0078,
+  "npmi_mean": 0.0752,
+  "npmi_sd": 0.0075,
+  "ari_mean": 0.7581,
+  "ari_sd": 0.1414,
+  "cv_per_seed": [
+   0.6423,
+   0.6348,
+   0.6394,
+   0.6557,
+   0.6418
+  ],
+  "npmi_per_seed": [
+   0.0699,
+   0.075,
+   0.0715,
+   0.0882,
+   0.0715
+  ],
+  "sec_mean": 2.3,
+  "checks": {
+   "row_order": true,
+   "requested_topics": true,
+   "in_vocab": true,
+   "finite": true
+  },
+  "topics_seed0": [
+   [
+    "model",
+    "prediction",
+    "training",
+    "machine_learning",
+    "feature",
+    "parameter",
+    "network",
+    "battery",
+    "cycle",
+    "optimization"
+   ],
+   [
+    "vehicle",
+    "unmanned_aerial",
+    "image",
+    "inspection",
+    "shooting",
+    "detection",
+    "target",
+    "traffic",
+    "camera",
+    "model"
+   ],
+   [
+    "artificial_intelligence",
+    "control",
+    "video",
+    "management",
+    "cycle",
+    "monitoring",
+    "analysis",
+    "model",
+    "detection",
+    "intelligent"
+   ],
+   [
+    "exercise",
+    "patient",
+    "training",
+    "artificial_intelligence",
+    "recommendation",
+    "body",
+    "posture",
+    "motion",
+    "terminal",
+    "analysis"
+   ],
+   [
+    "motion",
+    "action",
+    "human_body",
+    "skeleton",
+    "posture",
+    "recognition",
+    "video",
+    "model",
+    "image",
+    "human"
+   ],
+   [
+    "image",
+    "shooting",
+    "detection",
+    "model",
+    "processing",
+    "deep_learning",
+    "camera",
+    "recognition",
+    "feature",
+    "identification"
+   ],
+   [
+    "target",
+    "object",
+    "image",
+    "detection",
+    "shooting",
+    "video",
+    "camera",
+    "model",
+    "feature",
+    "skeleton"
+   ],
+   [
+    "camera",
+    "arranged",
+    "body",
+    "assembly",
+    "mechanism",
+    "plate",
+    "side",
+    "rod",
+    "shooting",
+    "frame"
+   ]
+  ],
+  "sec_per_seed": [
+   2.32,
+   2.31,
+   2.49,
+   1.96,
+   2.28
+  ]
+ },
+ "Doc2Vec-KMeans": {
+  "cv_mean": 0.617,
+  "cv_sd": 0.0115,
+  "npmi_mean": 0.0647,
+  "npmi_sd": 0.0018,
+  "ari_mean": 0.678,
+  "ari_sd": 0.1239,
+  "cv_per_seed": [
+   0.6188,
+   0.5969,
+   0.6243,
+   0.6207,
+   0.6242
+  ],
+  "npmi_per_seed": [
+   0.0647,
+   0.0622,
+   0.066,
+   0.0668,
+   0.0638
+  ],
+  "sec_mean": 67.4,
+  "checks": {
+   "row_order": true,
+   "requested_topics": true,
+   "in_vocab": true,
+   "finite": true
+  },
+  "topics_seed0": [
+   [
+    "health",
+    "machine_learning",
+    "patient",
+    "sensor",
+    "application",
+    "model",
+    "activity",
+    "performance",
+    "artificial_intelligence",
+    "iot"
+   ],
+   [
+    "exercise",
+    "image",
+    "artificial_intelligence",
+    "motion",
+    "body",
+    "training",
+    "object",
+    "model",
+    "terminal",
+    "copyright_kipo"
+   ],
+   [
+    "model",
+    "prediction",
+    "parameter",
+    "optimization",
+    "algorithm",
+    "feature",
+    "cycle",
+    "battery",
+    "optimal",
+    "evaluation"
+   ],
+   [
+    "image",
+    "detection",
+    "target",
+    "model",
+    "shooting",
+    "deep_learning",
+    "camera",
+    "feature",
+    "picture",
+    "three_dimensional"
+   ],
+   [
+    "model",
+    "machine_learning",
+    "least",
+    "training",
+    "image",
+    "cycle",
+    "target",
+    "artificial_intelligence",
+    "parameter",
+    "num"
+   ],
+   [
+    "arranged",
+    "camera",
+    "body",
+    "assembly",
+    "mechanism",
+    "plate",
+    "side",
+    "utility_model",
+    "connected",
+    "end"
+   ],
+   [
+    "action",
+    "human_body",
+    "motion",
+    "video",
+    "image",
+    "skeleton",
+    "recognition",
+    "behavior",
+    "posture",
+    "model"
+   ],
+   [
+    "image",
+    "intelligent",
+    "monitoring",
+    "shooting",
+    "management",
+    "camera",
+    "video",
+    "equipment",
+    "vehicle",
+    "control"
+   ]
+  ],
+  "sec_per_seed": [
+   71.93,
+   65.87,
+   69.42,
+   64.14,
+   65.7
+  ]
+ },
+ "BERTopic-Doc2Vec": {
+  "cv_mean": 0.6247,
+  "cv_sd": 0.0098,
+  "npmi_mean": 0.0811,
+  "npmi_sd": 0.0035,
+  "ari_mean": 0.4778,
+  "ari_sd": 0.0666,
+  "cv_per_seed": [
+   0.6141,
+   0.6367,
+   0.62,
+   0.6333,
+   0.6192
+  ],
+  "npmi_per_seed": [
+   0.0771,
+   0.085,
+   0.0836,
+   0.0821,
+   0.0779
+  ],
+  "sec_mean": 14.7,
+  "checks": {
+   "row_order": true,
+   "requested_topics": true,
+   "in_vocab": true,
+   "finite": true
+  },
+  "topics_seed0": [
+   [
+    "image",
+    "shooting",
+    "detection",
+    "vehicle",
+    "target",
+    "model",
+    "camera",
+    "deep_learning",
+    "identification",
+    "picture"
+   ],
+   [
+    "model",
+    "prediction",
+    "parameter",
+    "cycle",
+    "training",
+    "machine_learning",
+    "management",
+    "network",
+    "optimization",
+    "operation"
+   ],
+   [
+    "image",
+    "video",
+    "skeleton",
+    "model",
+    "human_body",
+    "target",
+    "action",
+    "recognition",
+    "feature",
+    "motion"
+   ],
+   [
+    "arranged",
+    "camera",
+    "body",
+    "mechanism",
+    "assembly",
+    "shooting",
+    "connected",
+    "utility_model",
+    "plate",
+    "side"
+   ],
+   [
+    "machine_learning",
+    "model",
+    "cycle",
+    "artificial_intelligence",
+    "sensor",
+    "product",
+    "health",
+    "least",
+    "control",
+    "patient"
+   ],
+   [
+    "exercise",
+    "training",
+    "motion",
+    "artificial_intelligence",
+    "patient",
+    "body",
+    "movement",
+    "image",
+    "analysis",
+    "posture"
+   ],
+   [
+    "image",
+    "object",
+    "game",
+    "model",
+    "video",
+    "player",
+    "sport",
+    "machine_learning",
+    "artificial_intelligence",
+    "least"
+   ],
+   [
+    "material",
+    "battery",
+    "layer",
+    "preparation",
+    "structure",
+    "lithium_ion",
+    "positive_electrode",
+    "cycle",
+    "carbon",
+    "performance"
+   ]
+  ],
+  "sec_per_seed": [
+   37.26,
+   9.17,
+   8.95,
+   9.16,
+   8.76
+  ]
+ },
+ "cross_config_ari_seed0": {
+  "LDA~NMF": 0.1731,
+  "LDA~KMeans-TFIDF": 0.118,
+  "LDA~Doc2Vec-KMeans": 0.2267,
+  "LDA~BERTopic-Doc2Vec": 0.2428,
+  "NMF~KMeans-TFIDF": 0.2589,
+  "NMF~Doc2Vec-KMeans": 0.1738,
+  "NMF~BERTopic-Doc2Vec": 0.2117,
+  "KMeans-TFIDF~Doc2Vec-KMeans": 0.0964,
+  "KMeans-TFIDF~BERTopic-Doc2Vec": 0.0993,
+  "Doc2Vec-KMeans~BERTopic-Doc2Vec": 0.2905
+ },
+ "cross_mean": 0.1891,
+ "timing_note": "sec = wall-clock seconds for fitting and topic extraction of one fit on a 2-vCPU machine; may include import/compilation overhead (first fit of a configuration); excludes shared preprocessing and encoding."
+}

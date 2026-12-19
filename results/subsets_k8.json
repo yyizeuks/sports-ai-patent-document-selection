@@ -1,0 +1,176 @@
+{
+ "S2": {
+  "docs": 1602,
+  "vocab": 2439,
+  "vocab_expected": 2439,
+  "vocab_match": true,
+  "common_with_base": 1602,
+  "restrict_refit_ari": 0.1935,
+  "topics": [
+   [
+    "image",
+    "object",
+    "ball",
+    "camera",
+    "frame"
+   ],
+   [
+    "exercise",
+    "patient",
+    "plan",
+    "prescription",
+    "artificial_intelligence"
+   ],
+   [
+    "game",
+    "event",
+    "sport",
+    "odds",
+    "graphic"
+   ],
+   [
+    "training",
+    "athlete",
+    "sensor",
+    "fitness",
+    "performance"
+   ],
+   [
+    "golf_swing",
+    "golf",
+    "swing",
+    "golf_club",
+    "golf_ball"
+   ],
+   [
+    "player",
+    "team",
+    "football",
+    "match",
+    "position"
+   ],
+   [
+    "motion",
+    "action",
+    "human_body",
+    "posture",
+    "recognition"
+   ],
+   [
+    "video",
+    "sport",
+    "frame",
+    "medium",
+    "activity"
+   ]
+  ],
+  "hard_pct": {
+   "0": 7.12,
+   "1": 11.74,
+   "2": 12.17,
+   "3": 31.15,
+   "4": 9.86,
+   "5": 7.12,
+   "6": 12.98,
+   "7": 7.87
+  },
+  "mass_pct": {
+   "0": 12.54,
+   "1": 8.67,
+   "2": 11.43,
+   "3": 31.49,
+   "4": 9.12,
+   "5": 7.55,
+   "6": 11.15,
+   "7": 8.05
+  },
+  "disagree": 263
+ },
+ "S3": {
+  "docs": 874,
+  "vocab": 1577,
+  "vocab_expected": 1577,
+  "vocab_match": true,
+  "common_with_base": 874,
+  "restrict_refit_ari": 0.1352,
+  "topics": [
+   [
+    "video",
+    "sport",
+    "intelligent",
+    "analysis",
+    "frame"
+   ],
+   [
+    "exercise",
+    "training",
+    "body",
+    "guidance",
+    "patient"
+   ],
+   [
+    "golf",
+    "ball",
+    "image",
+    "artificial_intelligence",
+    "golfer"
+   ],
+   [
+    "game",
+    "event",
+    "graphic",
+    "computing",
+    "computing_generates"
+   ],
+   [
+    "athlete",
+    "training",
+    "performance",
+    "real",
+    "monitoring"
+   ],
+   [
+    "golf_swing",
+    "swing",
+    "golf_club",
+    "analysis",
+    "image"
+   ],
+   [
+    "player",
+    "team",
+    "match",
+    "football",
+    "prediction"
+   ],
+   [
+    "motion",
+    "image",
+    "action",
+    "posture",
+    "recognition"
+   ]
+  ],
+  "hard_pct": {
+   "0": 11.44,
+   "1": 13.16,
+   "2": 11.78,
+   "3": 8.47,
+   "4": 16.36,
+   "5": 6.41,
+   "6": 13.73,
+   "7": 18.65
+  },
+  "mass_pct": {
+   "0": 17.36,
+   "1": 12.34,
+   "2": 10.26,
+   "3": 8.81,
+   "4": 15.82,
+   "5": 5.49,
+   "6": 11.81,
+   "7": 18.1
+  },
+  "disagree": 69
+ }
+}
